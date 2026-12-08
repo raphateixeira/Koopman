@@ -1,0 +1,59 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - Notas/*.qmd
+
+execute:
+  freeze: auto
+
+bibliography: Referencias.bib
+csl: abnt.csl
+
+website:
+  title: "Koopman"
+  description: "Operador de Koopman: linearização global de sistemas não lineares e Koopman-MPC — Prof. Dr. Raphael Teixeira (UFPA-CAMTUC-FEE)"
+  site-url: https://raphateixeira.github.io/Koopman/
+  repo-url: https://github.com/raphateixeira/Koopman
+  reader-mode: true
+  navbar:
+    background: "#FFFFFF"   # navbar branca (camada "Site" do TemaRTx.scss)
+    foreground: "#0F1B33"
+    title: "Koopman"
+    left:
+      - text: "Início"
+        href: https://raphateixeira.github.io/index.html
+      - text: "Koopman"
+        href: index.qmd
+    right:
+      - text: "Controle baseado em dados"
+        menu:
+          - text: "DeePC"
+            href: https://raphateixeira.github.io/DeePC/
+          - text: "DMD e EDMD"
+            href: https://raphateixeira.github.io/DMD-EDMD/
+          - text: "SINDy"
+            href: https://raphateixeira.github.io/SINDy/
+          - text: "Aprendizagem por Reforço"
+            href: https://raphateixeira.github.io/RL/
+          - text: "---"
+          - text: "Panorama"
+            href: https://raphateixeira.github.io/Notas/fundamentos/controle-baseado-dados/
+      - icon: github
+        href: https://github.com/raphateixeira/Koopman
+        aria-label: Repositório no GitHub
+  page-footer:
+    border: false
+    center: "©2026 Prof. Dr. Raphael Teixeira — UFPA-CAMTUC-FEE"
+
+format:
+  html:
+    theme: [cosmo, TemaRTx.scss]
+    toc: true
+    toc-depth: 3
+    code-fold: false
+    code-copy: true
+    code-tools: true
+    fig-align: center
+    lang: pt-BR

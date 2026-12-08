@@ -1,0 +1,33 @@
+---
+pagetitle: "Koopman"
+---
+
+::: {.rtx-hero}
+[Controle baseado em dados]{.rtx-eyebrow}
+
+# Koopman {.unnumbered .unlisted}
+
+Operador de Koopman: linearização global de sistemas não lineares e Koopman-MPC.
+
+[Prof. Dr. Raphael Teixeira · UFPA, Campus de Tucuruí]{.rtx-meta}
+
+::: {.rtx-acoes}
+[GitHub](https://github.com/raphateixeira/Koopman){.rtx-btn} [Panorama do controle baseado em dados](https://raphateixeira.github.io/Notas/fundamentos/controle-baseado-dados/){.rtx-btn}
+:::
+:::
+
+**Nota**
+
+* [Operador de Koopman](Notas/KoopmanNota.qmd) — Linearização Global de Sistemas Não Lineares.
+
+**Apresentações**
+
+* [Koopman](Notas/Koopman01Introducao.qmd)
+* [Koopman-MPC](Notas/Koopman02KoopmanMPC.qmd) — Preditores Lineares para Sistemas Não Lineares — Korda & Mezić (2018)
+
+**Códigos** (MATLAB/Python, em [`Codigos/`](https://github.com/raphateixeira/Koopman/tree/main/Codigos))
+
+* `Koopman01_MotorCC_Bilinear_MPC.m`
+* `Koopman02_InversorLCL_EDMD_RBF.m`
+
+**Outros métodos:** [DeePC](https://raphateixeira.github.io/DeePC/) · [DMD e EDMD](https://raphateixeira.github.io/DMD-EDMD/) · [SINDy](https://raphateixeira.github.io/SINDy/) · [Aprendizagem por Reforço](https://raphateixeira.github.io/RL/).
