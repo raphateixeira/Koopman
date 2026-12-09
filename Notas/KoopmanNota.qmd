@@ -114,7 +114,7 @@ drasticamente o custo computacional de resolver a otimização em tempo real
 - [Koopman — Introdução](Koopman01Introducao.qmd) (apresentação)
 - [Koopman-MPC](Koopman02KoopmanMPC.qmd) (apresentação)
 - [EDMD na Prática](https://raphateixeira.github.io/DMD-EDMD/Notas/DMD02EDMDPratica.html) (apresentação)
-- [Identificação de Modelos ARX por Mínimos Quadrados](https://raphateixeira.github.io/Notas/fundamentos/identificacao-sistemas/Ident03ARXMinimosQuadrados.html) (Identificacao) — a mesma estimação por mínimos quadrados sobre pares de dados, aqui sem o levantamento (*lifting*) para observáveis: o caso linear já-linear.
+- [Identificação de Modelos ARX por Mínimos Quadrados](https://raphateixeira.github.io/IdentificacaoSistemas/Notas/Ident03ARXMinimosQuadrados.html) (Identificacao) — a mesma estimação por mínimos quadrados sobre pares de dados, aqui sem o levantamento (*lifting*) para observáveis: o caso linear já-linear.
 
 ## Referências
 
