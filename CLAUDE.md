@@ -3,7 +3,7 @@
 ## Contexto
 Repositório público (`raphateixeira/Koopman`, site <https://raphateixeira.github.io/Koopman/>) de material didático e de
 pesquisa sobre **Koopman**, parte da linha de controle baseado em dados (repositórios irmãos: `DeePC`, `Koopman`,
-`DMD-EDMD`, `SINDy`, `RL`; panorama em `Notas/fundamentos/controle-baseado-dados/`). Criado em 2026-12-08 a partir de
+`DMD-EDMD`, `SINDy`, `RL`; índice dos métodos na seção `#controle-dados` do `index.qmd` do Notas; o panorama CBD01/CBD02 foi apagado em 2026-12-09). Criado em 2026-12-08 a partir de
 `controle-dados/Koopman/` (KoopmanNota, Koopman01Introducao, Koopman04KoopmanMPC → `Notas/Koopman02KoopmanMPC.qmd`) e `controle-dados/Codigos/Koopman/` (scripts 01 e 04 → `Codigos/Koopman01_*`, `Koopman02_*`) do repositório `Notas`, com o histórico de commits.
 
 ## Organização

@@ -13,7 +13,7 @@ Operador de Koopman: linearização global de sistemas não lineares e Koopman-M
 Faz parte da linha de **controle baseado em dados**: [DeePC](https://raphateixeira.github.io/DeePC/) ·
 [Koopman](https://raphateixeira.github.io/Koopman/) · [DMD e EDMD](https://raphateixeira.github.io/DMD-EDMD/) ·
 [SINDy](https://raphateixeira.github.io/SINDy/) · [Aprendizagem por Reforço](https://raphateixeira.github.io/RL/) ·
-[panorama](https://raphateixeira.github.io/Notas/fundamentos/controle-baseado-dados/).
+[índice dos métodos](https://raphateixeira.github.io/Notas/#controle-dados).
 Até 2026-12-08 este material ficava em `Notas/controle-dados/`.
 
 ## Renderização
